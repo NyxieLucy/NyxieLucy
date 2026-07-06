@@ -9,4 +9,3 @@ I'm **Nyx** (or **Nyxie**), an nb creator, traditional artist trying to build co
 <p align="center">
   <img src="assets/ryo-ryo-yamada.gif" width="90%" alt="kawaii ryo">
 </p>
-r
