@@ -58,7 +58,6 @@ I am **Nyx** (or **Nyxie**): a non-binary creator, traditional artist, and write
 |:--|:--|:--|
 | `⚔` | [**penkit**](https://github.com/NyxieLucy/penkit) | a lazy hacker's swiss-knife TUI for pentesting |
 | `◈` | [**SpaceCheck**](https://github.com/NyxieLucy/SpaceCheck) | a Rust TUI to watch disk usage and clean house |
-| `♫` | [**Ryoka**](https://github.com/NyxieLucy/Ryoka) | a modular Rust music-production workstation |
 | `❀` | [**personal-hyprland-conf**](https://github.com/NyxieLucy/personal-hyprland-conf) | NixOS + Hyprland rice with a theme engine |
 | `✧` | [**Otomia**](https://github.com/NyxieLucy/Otomia) | a text-based adventure inspired by the Jester's Oracle |
 
