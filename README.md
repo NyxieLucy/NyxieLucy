@@ -11,13 +11,16 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:13141c,50:2a2b3d,100:a8e6cf&height=190&section=header&text=Nyxie&fontSize=72&fontColor=e0e0e0&fontAlignY=36&desc=artist%20%E2%88%99%20poet%20%E2%88%99%20c%20gremlin&descAlignY=58&animation=twinkling" width="100%" />
 
 <a href="https://github.com/NyxieLucy">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=A8E6CF&center=true&vCenter=true&width=680&lines=welcome+to+my+sanctum+%E2%9C%A6;traditional+artist+%26+writer;C+%2F+NixOS+%2F+Wayland+enjoyer;professional+yak+shaver;nyx+the+failure+is+nyxing+again" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=A8E6CF&center=true&vCenter=true&width=680&lines=welcome+to+my+sanctum+%E2%9C%A6;traditional+artist+%26+writer;C+%2F+NixOS+%2F+Wayland+enjoyer;professional+yak+shaver;keeping+the+old+web+alive+%E2%9C%A6;nyx+the+failure+is+nyxing+again" alt="typing" />
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=NyxieLucy&label=travelers&color=a8e6cf&style=flat-square" alt="visitors" />
 <img src="https://img.shields.io/badge/pronouns-any%2Fall-a8e6cf?style=flat-square" alt="pronouns" />
 <img src="https://img.shields.io/badge/status-hyperfixating-ff8b94?style=flat-square" alt="status" />
 <img src="https://img.shields.io/badge/OS-NixOS-5277c3?style=flat-square&logo=nixos&logoColor=white" alt="os" />
+<a href="https://nyx-lucianis.neocities.org/">
+  <img src="https://img.shields.io/badge/web-neocities-a8e6cf?style=flat-square" alt="neocities" />
+</a>
 
 </div>
 
@@ -33,6 +36,18 @@ I am **Nyx** (or **Nyxie**): a non-binary creator, traditional artist, and write
 
 <p align="center">
   <img src="assets/ryo-ryo-yamada.gif" width="70%" alt="ryo" />
+</p>
+
+### `✦` my corner of the old web
+
+<p align="center">
+  <a href="https://nyx-lucianis.neocities.org/">
+    <img src="assets/button.svg" width="88" height="31" alt="nyxie.neocities.org" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>handmade pages, shrines, and ramblings &rarr; <a href="https://nyx-lucianis.neocities.org/"><b>nyx-lucianis.neocities.org</b></a></sub>
 </p>
 
 ---
