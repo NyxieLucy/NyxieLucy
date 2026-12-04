@@ -8,10 +8,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:13141c,50:2a2b3d,100:a8e6cf&height=190&section=header&text=Nyxie&fontSize=72&fontColor=e0e0e0&fontAlignY=36&desc=artist%20%E2%88%99%20poet%20%E2%88%99%20rust%20gremlin&descAlignY=58&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:13141c,50:2a2b3d,100:a8e6cf&height=190&section=header&text=Nyxie&fontSize=72&fontColor=e0e0e0&fontAlignY=36&desc=artist%20%E2%88%99%20poet%20%E2%88%99%20c%20gremlin&descAlignY=58&animation=twinkling" width="100%" />
 
 <a href="https://github.com/NyxieLucy">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=A8E6CF&center=true&vCenter=true&width=680&lines=welcome+to+my+sanctum+%E2%9C%A6;traditional+artist+%26+writer;Rust+%2F+NixOS+%2F+Wayland+enjoyer;professional+yak+shaver;nyx+the+failure+is+nyxing+again" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=A8E6CF&center=true&vCenter=true&width=680&lines=welcome+to+my+sanctum+%E2%9C%A6;traditional+artist+%26+writer;C+%2F+NixOS+%2F+Wayland+enjoyer;professional+yak+shaver;nyx+the+failure+is+nyxing+again" alt="typing" />
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=NyxieLucy&label=travelers&color=a8e6cf&style=flat-square" alt="visitors" />
@@ -26,7 +26,7 @@
 ```console
 nyxie@sanctum ~ % whoami
 Nyx / Nyxie — non-binary creator, traditional artist, writer & poet.
-I make things because they are interesting, then accidentally learn Rust.
+I make things because they are interesting, then accidentally learn C.
 ```
 
 I am **Nyx** (or **Nyxie**): a non-binary creator, traditional artist, and writer/poet trying to build cool stuff and learn along the way — as long as the stuff stays interesting.
