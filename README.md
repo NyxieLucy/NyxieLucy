@@ -56,10 +56,13 @@ I am **Nyx** (or **Nyxie**): a non-binary creator, traditional artist, and write
 
 | | thing | what it is |
 |:--|:--|:--|
+| `◈` | [**pIRC**](https://github.com/NyxieLucy/pIRC) | a private, encrypted peer-to-peer IRC-inspired chat client in C |
 | `⚔` | [**penkit**](https://github.com/NyxieLucy/penkit) | a lazy hacker's swiss-knife TUI for pentesting |
-| `◈` | [**SpaceCheck**](https://github.com/NyxieLucy/SpaceCheck) | a Rust TUI to watch disk usage and clean house |
-| `❀` | [**personal-hyprland-conf**](https://github.com/NyxieLucy/personal-hyprland-conf) | NixOS + Hyprland rice with a theme engine |
+| `◫` | [**SpaceCheck**](https://github.com/NyxieLucy/SpaceCheck) | a Rust TUI to watch disk usage and clean house |
+| `❀` | [**personal-hyprland-conf**](https://github.com/NyxieLucy/personal-hyprland-conf) | NixOS + Hyprland rice with a dynamic theme engine |
 | `✧` | [**Otomia**](https://github.com/NyxieLucy/Otomia) | a text-based adventure inspired by the Jester's Oracle |
+| `❖` | [**MorrocoCareer**](https://github.com/NyxieLucy/MorrocoCareer) | Morocco-focused job and concours aggregation in TypeScript |
+| `⌘` | [**rust-random-mini-projects**](https://github.com/NyxieLucy/rust-random-mini-projects) | a growing collection of Rust practice projects |
 
 ---
 
@@ -132,10 +135,9 @@ nyxie@sanctum ~ % cat /etc/motd
 ```text
    ███╗   ██╗██╗   ██╗██╗  ██╗██╗███████╗
    ████╗  ██║╚██╗ ██╔╝██║ ██╔╝██║██╔════╝
-   ██╔██╗ ██║ ╚████╔╝ █████╔╝ ██║█████╗
+   ██╔██╗ ██║ ╚████╔╝ █████╔╝ ██║███████╗
    ██║╚██╗██║  ╚██╔╝  ██╔═██╗ ██║██╔══╝
-   ██║ ╚████║   ██║   ██║  ██╗██║███████╗
-   ╚═╝  ╚═══╝   ╚═╝   ╚═╝  ╚═╝╚═╝╚══════╝
+   ██║ ╚═╝  ╚═══╝   ╚═╝  ╚═╝  ╚═╝  ╚══════╝
 
    you absolute legend. here, have a cookie:  ( ˶ˆ ᗜ ˆ˵ )
 ```
